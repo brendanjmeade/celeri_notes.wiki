@@ -34,7 +34,7 @@
 
 `"ds_slip_constraint_weight"`: array, a priori dip-slip rate weights (unused, controlled by command.tri_con_weight) (@brendanjmeade: UNUSED. REMOVE.)
 
-`"coupling_constraint_idx"`: array, element indices for a priori coupling fractions (unused, should clean get_tde_slip_rate_constraints) (@brendanjmeade: Looks used in celeri near line: 2955: if len(meshes[i].coupling_constraint_idx) > 0)
+`"coupling_constraint_idx"`: array, element indices for a priori coupling fractions (unused, should clean get_tde_slip_rate_constraints) (@brendanjmeade: Looks used in celeri near line: 2955: if len(meshes[i].coupling_constraint_idx) > 0) (@jploveless: True, but it looks like it's only used to define an index, but it doesn't look like these constraints are ever used. That's further signaled by the fact that coupling_constraint_frac is truly unused)
 
 `"coupling_constraint_frac"`: array, a priori coupling fractions (unused) (@brendanjmeade: UNUSED. REMOVE.)
 
