@@ -16,33 +16,33 @@
 
  `"side_slip_rate_weight"`: float, weight for zero-slip constraint on side elements
 
- `"a_priori_slip_filename"`: string, filename containing a priori slip rates (not used)
+ `"a_priori_slip_filename"`: string, filename containing a priori slip rates (not used) (@brendanjmeade: UNUSED.  BUT I THINK WE SHOULD KEEP BECAUSE I RECALL THAT IT WAS USEFUL THE PAST?)
 
  `"ss_slip_constraint_idx"`: array, element indices for a priori strike-slip rates
 
  `"ss_slip_constraint_rate"`: array, a priori strike-slip rates
 
- `"ss_slip_constraint_sig"`: array, a priori strike-slip rate uncertainties (unused)
+ `"ss_slip_constraint_sig"`: array, a priori strike-slip rate uncertainties (unused) (@brendanjmeade: UNUSED.  REMOVE.)
 
- `"ss_slip_constraint_weight"`: array, a priori strike-slip rate weights (unused, controlled by command.tri_con_weight)
+ `"ss_slip_constraint_weight"`: array, a priori strike-slip rate weights (unused, controlled by command.tri_con_weight) (@brendanjmeade: UNUSED.  REMOVE.)
 
  `"ds_slip_constraint_idx"`: array, element indices for a priori dip-slip rates
 
  `"ds_slip_constraint_rate"`: array, a priori dip-slip rates
 
- `"ds_slip_constraint_sig"`: array, a priori dip-slip rate uncertainties (unused)
+ `"ds_slip_constraint_sig"`: array, a priori dip-slip rate uncertainties (unused) (@brendanjmeade: UNUSED.  REMOVE.)
 
- `"ds_slip_constraint_weight"`: array, a priori dip-slip rate weights (unused, controlled by command.tri_con_weight)
+ `"ds_slip_constraint_weight"`: array, a priori dip-slip rate weights (unused, controlled by command.tri_con_weight) (@brendanjmeade: UNUSED.  REMOVE.)
 
- `"coupling_constraint_idx"`: array, element indices for a priori coupling fractions (unused, should clean get_tde_slip_rate_constraints)
+ `"coupling_constraint_idx"`: array, element indices for a priori coupling fractions (unused, should clean get_tde_slip_rate_constraints) (@brendanjmeade:  Looks used in celeri near line: 2955: `if len(meshes[i].coupling_constraint_idx) > 0`)
 
- `"coupling_constraint_frac"`: array, a priori coupling fractions (unused)
+ `"coupling_constraint_frac"`: array, a priori coupling fractions (unused) (@brendanjmeade: UNUSED.  REMOVE.)
 
- `"coupling_constraint_sigma"`: array, a priori coupling fraction uncertainties (unused)
+ `"coupling_constraint_sigma"`: array, a priori coupling fraction uncertainties (unused) (@brendanjmeade: UNUSED.  REMOVE.)
 
- `"coupling_constraint_weight"`: array, a priori coupling fraction weights (unused)
+ `"coupling_constraint_weight"`: array, a priori coupling fraction weights (unused) (@brendanjmeade: UNUSED.  REMOVE.)
 
- `"qp_mesh_tde_bound"`: int (0/1 flag), purpose unclear (unused)
+ `"qp_mesh_tde_bound"`: int (0/1 flag), purpose unclear (unused) (@brendanjmeade: UNUSED.  REMOVE.)
 
  `"qp_mesh_tde_slip_rate_lower_bound_ss"`: float, QP strike-slip rate lower bound
 
