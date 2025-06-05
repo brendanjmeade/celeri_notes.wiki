@@ -52,7 +52,7 @@
 
  `"qp_mesh_tde_slip_rate_upper_bound_ds"`: float, QP dip-slip rate upper bound
 
- `"qp_mesh_tde_bound_coupling"`: int (0/1 flag), purpose unclear (unused)
+ `"qp_mesh_tde_bound_coupling"`: int (0/1 flag), purpose unclear (unused) (@brendanjmeade: UNUSED.  REMOVE.)
 
  `"qp_mesh_tde_slip_rate_lower_bound_ss_coupling"`: float, QP strike-slip coupling lower bound
 
@@ -68,24 +68,24 @@
 
  `"iterative_coupling_kinematic_slip_regularization_scale"`: float (>0), absolute value of minimum kinematic slip rate (to prevent coupling from blowing up) 
 
- `"mesh_tde_bound"`: int (0/1 flag), purpose unclear (unused)
+ `"mesh_tde_bound"`: int (0/1 flag), purpose unclear (unused) (@brendanjmeade: UNUSED.  REMOVE.)
 
- `"mesh_tde_slip_rate_bound_lower_ss"`: int, purpose unclear (unused, replaced by qp*?)
+ `"mesh_tde_slip_rate_bound_lower_ss"`: int, purpose unclear (unused, replaced by qp*?) (@brendanjmeade: UNUSED.  REMOVE.)
 
- `"mesh_tde_slip_rate_bound_upper_ss"`: int, purpose unclear (unused, replaced by qp*?)
+ `"mesh_tde_slip_rate_bound_upper_ss"`: int, purpose unclear (unused, replaced by qp*?) (@brendanjmeade: UNUSED.  REMOVE.)
 
- `"mesh_tde_slip_rate_bound_lower_ds"`: int, purpose unclear (unused, replaced by qp*?)
+ `"mesh_tde_slip_rate_bound_lower_ds"`: int, purpose unclear (unused, replaced by qp*?) (@brendanjmeade: UNUSED.  REMOVE.)
 
- `"mesh_tde_slip_rate_bound_upper_ds"`: int, purpose unclear (unused, replaced by qp*?)
+ `"mesh_tde_slip_rate_bound_upper_ds"`: int, purpose unclear (unused, replaced by qp*?) (@brendanjmeade: UNUSED.  REMOVE.)
 
- `"mesh_tde_coupling_bound"`: int, purpose unclear (unused, replaced by qp*?)
+ `"mesh_tde_coupling_bound"`: int, purpose unclear (unused, replaced by qp*?) (@brendanjmeade: UNUSED.  REMOVE.)
 
- `"mesh_tde_coupling_bound_lower_ss"`: int, purpose unclear (unused, replaced by qp*?)
+ `"mesh_tde_coupling_bound_lower_ss"`: int, purpose unclear (unused, replaced by qp*?) (@brendanjmeade: UNUSED.  REMOVE.)
 
- `"mesh_tde_coupling_upper_ss"`: int, purpose unclear (unused, replaced by qp*?)
+ `"mesh_tde_coupling_upper_ss"`: int, purpose unclear (unused, replaced by qp*?) (@brendanjmeade: UNUSED.  REMOVE.)
 
- `"mesh_tde_coupling_lower_ds"`: int, purpose unclear (unused, replaced by qp*?)
+ `"mesh_tde_coupling_lower_ds"`: int, purpose unclear (unused, replaced by qp*?) (@brendanjmeade: UNUSED.  REMOVE.)
 
- `"mesh_tde_coupling_upper_ds"`: int, purpose unclear (unused, replaced by qp*?)
+ `"mesh_tde_coupling_upper_ds"`: int, purpose unclear (unused, replaced by qp*?) (@brendanjmeade: UNUSED.  REMOVE.)
 
  `"mesh_tde_modes_bc_weight"`: float, weight of slip rate constraints for eigenmode approach
