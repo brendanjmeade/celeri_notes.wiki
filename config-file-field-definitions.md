@@ -1,4 +1,4 @@
-`"apriori_block_name"`: string, name of file containing a priori constraints on block rotation
+`"apriori_block_name"`: string, name of file containing a priori constraints on block rotation. *Flagged as unexpected after refactor*
 
 `"atol"`: float, Primary tolerance for H-matrix solve
 
@@ -20,7 +20,7 @@
 
 `"coupling_bounds_total_percentage_satisfied_target"`: float, Percentage of triangles that must satisfy coupling constraints
 
-`"fault_resolution"`: float, purpose unclear (unused)
+`"fault_resolution"`: float, purpose unclear (unused). *Flagged as unexpected after refactor*
 
 `"file_name"`: string, Name of this command file (unused, because it's a required input?)
 
@@ -34,17 +34,17 @@
 
 `"h_matrix_tol"`: float, H-matrix tolerance 
 
-`"inversion_param01"`: int, unused
+`"inversion_param01"`: int, unused. *Flagged as unexpected after refactor*
 
-`"inversion_param02"`: int, unused
+`"inversion_param02"`: int, unused. *Flagged as unexpected after refactor*
 
-`"inversion_param03"`: int, unused
+`"inversion_param03"`: int, unused. *Flagged as unexpected after refactor*
 
-`"inversion_param04"`: int, unused
+`"inversion_param04"`: int, unused. *Flagged as unexpected after refactor*
 
-`"inversion_param05"`: int, unused
+`"inversion_param05"`: int, unused. *Flagged as unexpected after refactor*
 
-`"inversion_type"`: string, unused
+`"inversion_type"`: string, unused. *Flagged as unexpected after refactor*
 
 `"iterative_solver"`: string, Interative solver type (lsqr | lsmr)
 
@@ -84,7 +84,7 @@
 
 `"plot_input_summary"`: int, Flag for saving summary plot of input data (0 | 1)
 
-`"pmag_tri_smooth"`: int, Flag for weighting Laplacian smoothing by resolution (0 | 1) (unused)
+`"pmag_tri_smooth"`: int, Flag for weighting Laplacian smoothing by resolution (0 | 1) (unused). *Flagged as unexpected after refactor*
 
 `"printslipcons"`: int, Flag for printing slip constraints (0 | 1) (unused)
 
@@ -102,9 +102,9 @@
 
 `"sar_file_name"`: string, Name of SAR LOS file name (check replacement by `"los_file_name")
 
-`"sar_ramp"`: int, Polynomial order for SAR ramp estimation (unused)
+`"sar_ramp"`: int, Polynomial order for SAR ramp estimation (unused). *Flagged as unexpected after refactor*
 
-`"sar_weight"`: float, Weighting of SAR dataset 
+`"sar_weight"`: float, Weighting of SAR dataset. *Flagged as unexpected after refactor* 
 
 `"save_elastic"`: int, Flag for saving elastic calculations (0 | 1)
 
@@ -154,6 +154,6 @@
 
 `"tri_smooth"`: float, Global triangular smoothing weight (unused, set in mesh parameters)
 
-`"tvr_lambda"`: float, Total Variational Regularization parameter (unused)
+`"tvr_lambda"`: float, Total Variational Regularization parameter (unused). *Flagged as unexpected after refactor*
 
 `"unit_sigmas"`: int, Flag for forcing all data uncertainties to 1 (0 | 1)
