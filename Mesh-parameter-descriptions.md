@@ -29,8 +29,6 @@ All of these have been removed/updated in the `*mesh.json` files in the celeri r
 
 `"ds_slip_constraint_rate"`: array, a priori dip-slip rates
 
-`"coupling_constraint_idx"`: array, element indices for a priori coupling fractions (unused, should clean get_tde_slip_rate_constraints) (@brendanjmeade: Looks used in celeri near line: 2955: if len(meshes[i].coupling_constraint_idx) > 0) (@jploveless: True, but it looks like it's only used to define an index, but it doesn't look like these constraints are ever used. That's further signaled by the fact that coupling_constraint_frac is truly unused)
-
 `"qp_mesh_tde_slip_rate_lower_bound_ss"`: float, QP strike-slip rate lower bound
 
 `"qp_mesh_tde_slip_rate_upper_bound_ss"`: float, QP strike-slip rate upper bound
